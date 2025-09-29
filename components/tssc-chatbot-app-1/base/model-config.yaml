@@ -1,0 +1,6 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: tssc-chatbot-app-1-model-config
+data:
+  MODEL_ENDPOINT: "http://tssc-chatbot-app-1-model-server:8001"
